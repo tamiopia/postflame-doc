@@ -1,0 +1,10 @@
+"use client"
+import { ThemeProvider as NextThemesProvider, type ThemeProviderProps } from "next-themes"
+
+export function ThemeProvider({ children, ...props }: ThemeProviderProps) {
+  return (
+    <NextThemesProvider {...props} storageKey="postflame-theme" disableTransitionOnChange={false}>
+      {children}
+    </NextThemesProvider>
+  )
+}
